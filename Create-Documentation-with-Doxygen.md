@@ -5,9 +5,9 @@ You just have to edit the doxy-config-file and run doxygen, but at first downloa
 ### Edit the config-file
 Open the Doxygen.in in arcticdev\doc and use the editor´s find/replace-function for these changes:
 
-<code>@top_srcdir@/ -> ../ for example C:\Users\Users\arcticdev </code>
+<code>@top_srcdir@/ -> ../</code>
 
-<code>@rev_hash@ -> "rev_hash" for example "arcticdev hash 82a84cd3f7edbeff6245ba3c8a399a8f5b0fe404"</code>
+<code>@rev_hash@ -> "rev_hash"</code> for example "arcticdev hash 82a84cd3f7edbeff6245ba3c8a399a8f5b0fe404"
 
 ### Run doxygen
 * Open cmd and go to the folder ../contrib/doc and run the command: doxygen Doxyfile.in
