@@ -10,6 +10,5 @@ Open the Doxygen.in in arcticdev\doc and use the editor´s find/replace-function
 <code>@rev_hash@ -> "rev_hash" for example "arcticdev hash 82a84cd3f7edbeff6245ba3c8a399a8f5b0fe404"</code>
 
 ### Run doxygen
-Open cmd and go to the folder ../contrib/doc and run the command: doxygen Doxyfile.in
-
-That s it. Open index.html in ../contrib/doc/html with your browser and enjoy.
+* Open cmd and go to the folder ../contrib/doc and run the command: doxygen Doxyfile.in
+* That s it. Open index.html in ../contrib/doc/html with your browser and enjoy.
