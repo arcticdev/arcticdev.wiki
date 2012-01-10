@@ -11,4 +11,5 @@ Open the Doxygen.in in arcticdev\doc and use the editor´s find/replace-function
 
 ### Run doxygen
 Open cmd and go to the folder ../contrib/doc and run the command: doxygen Doxyfile.in
+
 That s it. Open index.html in ../contrib/doc/html with your browser and enjoy.
