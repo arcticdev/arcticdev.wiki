@@ -1,5 +1,5 @@
 This wiki is a repository of information about the ArcTic project. 
-### What is ArcTic ?
+### What is ArcTic ? [![Build Status](https://travis-ci.org/arcticdev/arcticdev.svg)](https://travis-ci.org/arcticdev/arcticdev)
 ArcTic - [free](http://wikipedia.org/wiki/GNU_General_Public_License), project based on the license GPL. 
 The project is the creation of alternative software. Source code is written in the draft C/[C++](http://wikipedia.org/wiki/C++), it is open, it is possible to change it, enter their amendments and improvements to recompile at its discretion.	
 
