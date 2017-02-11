@@ -8,4 +8,4 @@ ArcTic a project is full functional the world of retinue of server Warcraft, inc
 ### Platform support
 ArcTic implemented under the operating system [Linux](http://wikipedia.org/wiki/Linux), [Mac OS](http://wikipedia.org/wiki/Mac_OS) , [Microsoft](http://wikipedia.org/wiki/Microsoft_Windows Microsoft) and [FreeBSD](http://wikipedia.org/wiki/FreeBSD).
 ### Guides
-* [Create Documentation with Doxygen](https://github.com/arcticdev/arcticdev/wiki/Create-Documentation-with-Doxygen)
+* [Create Documentation with Doxygen](https://github.com/arcticdev/arcticdev/wiki/Create-Doxygen-Doc.)
